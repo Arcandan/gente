@@ -3,12 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GENTE — Gremio Empresarial Nacional de Transporte</title>
-<meta name="description" content="Gremio Empresarial Nacional de Transporte GENTE. 120 empresas agremiadas y más de 20 años defendiendo el Transporte Terrestre Automotor Especial en Colombia.">
+<title>GENTE — Propuesta con Congreso 2027</title>
+<meta name="description" content="Gremio Empresarial Nacional de Transporte GENTE. 120 empresas agremiadas y más de 20 años defendiendo el Transporte Terrestre Automotor Especial en Colombia. Congreso Nacional de Transporte Especial 2027: 25 y 26 de febrero, Hotel Dorado La 70, Medellín.">
 <link rel="icon" type="image/png" href="assets/img/isotipo-gente.png">
 <link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/blog.css">
 </head>
 <body>
+
+<!-- ======================= CINTA DE ANUNCIO (INTEGRACIÓN CONGRESO) ======================= -->
+<div class="anuncio">
+  <a href="#congreso">
+    <b>Congreso Nacional de Transporte Especial 2027</b>
+    <span>· 25 y 26 de febrero · Hotel Dorado La 70, Medellín</span>
+    <span class="anuncio__ir">Ver programa e inscripción →</span>
+  </a>
+</div>
 
 <!-- ======================= ENCABEZADO ======================= -->
 <header class="cabecera">
@@ -19,14 +29,27 @@
     </div>
     <nav class="menu">
       <a href="#gremio">El gremio</a>
-      <a href="#agremiados">Agremiados</a>
+      <a class="menu__congreso" href="#congreso">Congreso 2027</a>
+      <a href="expositores.html">Expositores</a>
       <a href="#problematica">Problemática</a>
       <a href="#peticion">Nuestra petición</a>
+      <a href="blog.html">Blog</a>
       <a href="#contacto">Contacto</a>
       <a class="boton boton--linea" href="#contacto">Afíliese</a>
     </nav>
+    <!-- Visible solo en pantallas pequeñas, donde el menú se oculta -->
+    <a class="boton boton--primario boton--movil" href="#inscripcion">Inscripción</a>
   </div>
 </header>
+
+<!-- ======================= HERO (PIEZA GRÁFICA DE LA DISEÑADORA) ======================= -->
+<!-- Imagen de referencia entregada por la diseñadora: assets/img/congreso/hero-congreso.jpg -->
+<section class="hero" aria-label="Congreso Nacional de Transporte Especial 2027">
+  <a class="hero__enlace" href="#inscripcion">
+    <img src="assets/img/congreso/hero-congreso.jpg" width="1600" height="853"
+         alt="Congreso Nacional de Transporte Especial 2027. Medellín, Hotel Dorado La 70, 25 y 26 de febrero de 2027. Inscripción anticipada $470.000 hasta el 10 de diciembre. Informes: 324 359 19 43, gerencia@movilidadalderecho.com">
+  </a>
+</section>
 
 <!-- ======================= PORTADA ======================= -->
 <section class="portada">
@@ -38,14 +61,21 @@
          intereses del sector que sostiene el turismo, la educación y la movilidad
          empresarial del país.</p>
       <div class="portada__acciones">
-        <a class="boton boton--primario" href="#peticion">Conozca nuestra petición</a>
+        <a class="boton boton--primario" href="#inscripcion">Inscríbase al Congreso 2027</a>
+        <a class="boton boton--secundario" href="#peticion">Conozca nuestra petición</a>
         <a class="boton boton--secundario" href="#problematica">Los 11 puntos críticos</a>
+        <a class="boton boton--secundario" href="expositores.html">Quiero ser expositor</a>
       </div>
     </div>
     <div>
-      <div class="portada__sello">
-        <img src="assets/img/logo-gente.png" alt="Sello institucional GENTE">
-      </div>
+      <!-- Tarjeta del congreso: reemplaza al sello (el logo ya está en el encabezado y el pie) -->
+      <aside class="evento" aria-label="Congreso Nacional de Transporte Especial 2027">
+        <span class="evento__etiqueta">Congreso Nacional de<br>Transporte Especial 2027</span>
+        <div class="evento__fecha"><b>25 y 26</b> de febrero de 2027</div>
+        <div class="evento__lugar">Hotel Dorado La 70 · Medellín</div>
+        <p class="evento__lema">“El sector necesita que nos pongamos de acuerdo sobre lo importante”</p>
+        <a class="boton boton--primario" href="#congreso">Ver programa</a>
+      </aside>
     </div>
   </div>
 </section>
@@ -87,57 +117,215 @@
         <h3>Construcción de soluciones</h3>
         <p>Participación técnica en mesas de trabajo para estructurar hojas de ruta
            normativas y operativas de corto y mediano plazo.</p>
+        <p><a href="#congreso">El Congreso 2027, espacio para construirlas →</a></p>
       </article>
     </div>
   </div>
 </section>
 
-
-<!-- ======================= AGREMIADOS (CARRUSEL) ======================= -->
-<!-- Ubicación: prueba social, inmediatamente después de "Quiénes somos"
-     y antes del diagnóstico. Los logotipos son de EJEMPLO (empresas ficticias);
-     reemplazar por los reales en assets/img/agremiados/ -->
-<section class="seccion seccion--agremiados" id="agremiados">
+<!-- ======================= CONGRESO 2027 (NUEVO) ======================= -->
+<section class="seccion seccion--congreso" id="congreso">
   <div class="contenedor">
-    <div class="seccion__intro seccion__intro--centrado">
-      <span class="etiqueta">Nuestras afiliadas</span>
-      <h2>120 empresas que operan dentro de la legalidad</h2>
-      <p>Compañías de Transporte Terrestre Automotor Especial de todo el país
-         representadas por el gremio.</p>
+    <div class="seccion__intro">
+      <span class="etiqueta">Congreso Nacional de Transporte Especial 2027</span>
+      <h2>Un espacio construido por y para el sector</h2>
+      <p>GENTE y ASONALTET invitan a empresarios, gerentes y directivos del transporte
+         especial y de turismo al congreso del jueves 25 y viernes 26 de febrero de 2027,
+         en el Hotel Dorado La 70 de Medellín. Más que un evento, es una convocatoria a unir
+         voces: discutir con rigor los temas del sector, construir posiciones comunes y
+         llevarlas, de manera organizada, ante las autoridades que toman las decisiones.</p>
+    </div>
+
+    <!-- Componentes del congreso -->
+    <div class="rejilla rejilla--4">
+      <article class="tarjeta">
+        <span class="tarjeta__num">01</span>
+        <h3>Foro académico</h3>
+        <p>Agenda completa con expertos y autoridades sobre la regulación, la operación y los
+           retos actuales del transporte especial.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="tarjeta__num">02</span>
+        <h3>Mesas de discusión sectorial</h3>
+        <p>Los temas que hoy preocupan a las empresas, puestos sobre la mesa para llegar a
+           acuerdos y propuestas comunes.</p>
+        <p><a href="#problematica">Ver los 11 puntos críticos →</a></p>
+      </article>
+      <article class="tarjeta">
+        <span class="tarjeta__num">03</span>
+        <h3>Rueda de negocios</h3>
+        <p>Encuentros entre empresas transportadoras, proveedores y aliados para generar
+           oportunidades concretas.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="tarjeta__num">04</span>
+        <h3>Muestra comercial</h3>
+        <p>Exhibición de productos, servicios y soluciones para el sector.</p>
+      </article>
+    </div>
+
+    <!-- Ruta del encuentro -->
+    <h3 class="subtitulo">Ruta del encuentro</h3>
+    <ol class="ruta">
+      <li class="ruta__paso">
+        <span class="ruta__fecha">Jue 25 y vie 26 feb</span>
+        <h4>Congreso</h4>
+        <p>Foro académico, mesas sectoriales, rueda de negocios y muestra comercial en el Hotel Dorado La 70.</p>
+      </li>
+      <li class="ruta__paso">
+        <span class="ruta__fecha">Vie 26 feb · noche</span>
+        <h4>Integración</h4>
+        <p>Terraza 360 del hotel, con una de las mejores vistas de Medellín.</p>
+      </li>
+      <li class="ruta__paso ruta__paso--opcional">
+        <span class="ruta__fecha">Sáb 27 feb · opcional</span>
+        <h4>Tour a Guatapé</h4>
+        <p>Cierre del encuentro en uno de los destinos turísticos más emblemáticos de Antioquia.</p>
+      </li>
+    </ol>
+
+    <!-- Autoridades invitadas -->
+    <div class="autoridades">
+      <div>
+        <h3>Autoridades invitadas</h3>
+        <p>Se extendió invitación a las autoridades del sector para que el diálogo entre
+           empresarios y Estado sea directo y productivo. Su participación está por confirmar.</p>
+      </div>
+      <ul class="autoridades__lista">
+        <li>Ministerio de Transporte</li>
+        <li>Superintendencia de Transporte</li>
+        <li>Ministerio de Comercio, Industria y Turismo</li>
+        <li>Otras entidades del sector</li>
+      </ul>
     </div>
   </div>
+</section>
 
-  <div class="marquesina" aria-label="Logotipos de empresas agremiadas">
-    <div class="marquesina__pista">
-      <ul class="marquesina__grupo">
-        <li class="marquesina__item"><img src="assets/img/agremiados/transandes.svg" alt="TransAndes" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/rutaviva.svg" alt="RutaViva" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/movilcaribe.svg" alt="MovilCaribe" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/expresocafetero.svg" alt="Expreso Cafetero" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/altiplano.svg" alt="Altiplano Tours" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/sierratrans.svg" alt="SierraTrans" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/vialsur.svg" alt="Vial Sur" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/conexionorinoco.svg" alt="Conexión Orinoco" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/magdalenabus.svg" alt="Magdalena Bus" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/granrutas.svg" alt="Gran Rutas" loading="lazy"></li>
+<!-- ======================= INSCRIPCIÓN (NUEVO) ======================= -->
+<section class="seccion seccion--alt" id="inscripcion">
+  <div class="contenedor">
+    <div class="seccion__intro">
+      <span class="etiqueta">Inscripción</span>
+      <h2>Reserve su cupo y el de su equipo</h2>
+      <p>Valores por persona, en pesos colombianos. La inscripción anticipada tiene un
+         descuento de $50.000 por persona frente a la tarifa regular.</p>
+    </div>
+
+    <div class="tarifas">
+      <article class="tarifa" data-hasta="2026-12-10">
+        <span class="tarifa__estado" hidden>Tarifa vigente</span>
+        <h3>Inscripción anticipada</h3>
+        <div class="tarifa__valor">$470.000</div>
+        <div class="tarifa__nota">Hasta el 10 de diciembre de 2026</div>
+      </article>
+      <article class="tarifa" data-desde="2026-12-11">
+        <span class="tarifa__estado" hidden>Tarifa vigente</span>
+        <h3>Inscripción regular</h3>
+        <div class="tarifa__valor">$520.000</div>
+        <div class="tarifa__nota">A partir del 11 de diciembre de 2026</div>
+      </article>
+      <article class="tarifa tarifa--extra">
+        <h3>Tour opcional a Guatapé</h3>
+        <div class="tarifa__valor">$140.000</div>
+        <div class="tarifa__nota">Sábado 27 de febrero · valor adicional</div>
+      </article>
+    </div>
+
+    <div class="incluye">
+      <h3>La inscripción incluye</h3>
+      <ul class="lista-ok">
+        <li>Participación en el foro académico, mesas sectoriales, rueda de negocios y muestra comercial.</li>
+        <li>Refrigerios y almuerzos de los dos días del congreso.</li>
+        <li>Noche de integración en la Terraza 360 del hotel (viernes 26).</li>
       </ul>
-      <ul class="marquesina__grupo" aria-hidden="true">
-        <li class="marquesina__item"><img src="assets/img/agremiados/transandes.svg" alt="TransAndes" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/rutaviva.svg" alt="RutaViva" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/movilcaribe.svg" alt="MovilCaribe" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/expresocafetero.svg" alt="Expreso Cafetero" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/altiplano.svg" alt="Altiplano Tours" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/sierratrans.svg" alt="SierraTrans" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/vialsur.svg" alt="Vial Sur" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/conexionorinoco.svg" alt="Conexión Orinoco" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/magdalenabus.svg" alt="Magdalena Bus" loading="lazy"></li>
-        <li class="marquesina__item"><img src="assets/img/agremiados/granrutas.svg" alt="Gran Rutas" loading="lazy"></li>
-      </ul>
+      <div class="incluye__acciones">
+        <a class="boton boton--primario" href="https://wa.me/573103727710?text=Hola%2C%20quiero%20inscribirme%20al%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener">Inscribirme por WhatsApp</a>
+        <a class="boton boton--linea" href="mailto:gerencia@movilidadalderecho.com?subject=Inscripci%C3%B3n%20Congreso%20Nacional%20de%20Transporte%20Especial%202027">Escribir al correo</a>
+      </div>
+      <p class="incluye__contacto">WhatsApp: 310 372 7710 · Correo: gerencia@movilidadalderecho.com</p>
     </div>
   </div>
+</section>
 
-  <div class="contenedor" style="text-align:center;margin-top:34px">
-    <a class="boton boton--linea" href="#contacto">Ver cómo afiliarse</a>
+<!-- ======================= SEDE Y ALOJAMIENTO (NUEVO) ======================= -->
+<section class="seccion" id="sede">
+  <div class="contenedor">
+    <div class="seccion__intro">
+      <span class="etiqueta">Sede y alojamiento</span>
+      <h2>Hotel Dorado La 70, Medellín</h2>
+      <p>Carrera 70 No. 44B-66, sector Laureles – Estadio. Salones de eventos totalmente
+         dotados, restaurante, casino y terraza panorámica, en una de las zonas más agradables
+         y de mejor oferta gastronómica de la ciudad.</p>
+    </div>
+
+    <div class="galeria">
+      <figure><img src="assets/img/congreso/salon-1.jpg" alt="Salón del congreso, montaje con mesas y pantalla" loading="lazy"><figcaption>Salón del congreso</figcaption></figure>
+      <figure><img src="assets/img/congreso/salon-2.jpg" alt="Salón del congreso visto desde el fondo" loading="lazy"><figcaption>Salón del congreso</figcaption></figure>
+      <figure><img src="assets/img/congreso/fachada.jpg" alt="Fachada del Hotel Dorado La 70" loading="lazy"><figcaption>Fachada del hotel</figcaption></figure>
+      <figure><img src="assets/img/congreso/habitacion-1.jpg" alt="Habitación con cama doble y sala" loading="lazy"><figcaption>Habitación</figcaption></figure>
+      <figure><img src="assets/img/congreso/habitacion-2.jpg" alt="Habitación estándar con escritorio" loading="lazy"><figcaption>Habitación</figcaption></figure>
+      <figure><img src="assets/img/congreso/restaurante.jpg" alt="Restaurante del hotel" loading="lazy"><figcaption>Restaurante</figcaption></figure>
+    </div>
+
+    <h3 class="subtitulo">Tarifas especiales de alojamiento para el congreso</h3>
+    <div class="tarifas tarifas--hab">
+      <article class="tarifa">
+        <h3>Estándar individual</h3>
+        <div class="tarifa__valor">$249.000</div>
+        <div class="tarifa__nota">+ IVA · por noche</div>
+      </article>
+      <article class="tarifa">
+        <h3>Doble matrimonial o twin</h3>
+        <div class="tarifa__valor">$319.000</div>
+        <div class="tarifa__nota">+ IVA · por noche · 2 camas</div>
+      </article>
+      <article class="tarifa">
+        <h3>Triple</h3>
+        <div class="tarifa__valor">$389.000</div>
+        <div class="tarifa__nota">+ IVA · por noche</div>
+      </article>
+    </div>
+
+    <div class="incluye incluye--2col">
+      <div>
+        <h3>La tarifa de alojamiento incluye</h3>
+        <ul class="lista-ok">
+          <li>Desayuno americano (6:00 a.m. a 9:00 a.m.)</li>
+          <li>Coctel de bienvenida</li>
+          <li>Bono para jugar en el casino</li>
+          <li>Wifi</li>
+        </ul>
+      </div>
+      <div>
+        <h3>&nbsp;</h3>
+        <ul class="lista-ok">
+          <li>Gimnasio</li>
+          <li>Turco</li>
+          <li>Parqueadero</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota">Otras opciones de hospedaje: hay disponibilidad en hoteles cercanos de la zona
+       Estadio – Laureles, a pocos minutos a pie del hotel sede.</p>
+  </div>
+</section>
+
+<!-- ======================= CIERRE DEL CONGRESO ======================= -->
+<section class="seccion seccion--cierre">
+  <div class="contenedor">
+    <div class="cierre">
+      <div>
+        <h2>Contamos con su presencia</h2>
+        <p>El futuro del transporte especial se construye entre todos. Lo invitamos a ser parte
+           de esta conversación, a traer las inquietudes de su empresa y a sumar su voz a las
+           propuestas del sector.</p>
+        <p class="cierre__firma">Liliana Patricia Leal Lugo · Directora Ejecutiva<br>GENTE · ASONALTET</p>
+      </div>
+      <div class="cierre__acciones">
+        <a class="boton boton--primario" href="#inscripcion">Ver inscripción</a>
+        <a class="boton boton--secundario" href="#contacto">Informes</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -225,6 +413,7 @@
         <p>La exposición formal de los once puntos fue radicada ante la Comisión de Empalme del
            Ministerio de Transporte.</p>
         <p><a href="#contacto">Solicitar el documento</a></p>
+        <p><a href="#congreso">Llevarlos a las mesas del Congreso 2027 →</a></p>
       </article>
     </div>
   </div>
@@ -242,6 +431,9 @@
            Superintendencia de Transporte y los representantes legales de los gremios suscritos.</p>
         <p>El propósito: construir soluciones conjuntas que salvaguarden la legalidad, la
            seguridad vial y la estabilidad socioeconómica de miles de familias.</p>
+        <p class="peticion__congreso">El Congreso Nacional de Transporte Especial 2027 es el espacio
+           para construir posiciones comunes y llevarlas, de manera organizada, ante las
+           autoridades. <a href="#congreso">Conozca el congreso →</a></p>
       </div>
       <div>
         <ul class="lista-check">
@@ -252,6 +444,23 @@
         </ul>
         <a class="boton boton--primario" href="#contacto" style="margin-top:12px">Agendar una reunión</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BLOG (REFERENCIA A PÁGINA PROPIA) ======================= -->
+<section class="seccion seccion--blog" id="blog">
+  <div class="contenedor">
+    <div class="blog-ref">
+      <div class="blog-ref__texto">
+        <h2>Blog</h2>
+        <p class="blog-ref__sub">Notas informativas del gremio</p>
+      </div>
+      <!-- Mini tablero informativo (decorativo) -->
+      <div class="mini-tablero" aria-hidden="true">
+        <div class="aviso"></div><div class="aviso"></div><div class="aviso"></div>
+      </div>
+      <a class="boton boton--linea" href="blog.html">Ver las notas →</a>
     </div>
   </div>
 </section>
@@ -288,11 +497,12 @@
             <div class="dato__valor">Cra 51D #67-44, piso 3 — Medellín, Antioquia</div>
           </div>
         </div>
-        <div class="dato">
-          <div class="dato__icono">in</div>
+        <div class="dato dato--congreso">
+          <div class="dato__icono">★</div>
           <div>
-            <div class="dato__clave">LinkedIn</div>
-            <div class="dato__valor"><a href="https://www.linkedin.com/in/liliana-leal-lugo/" target="_blank" rel="noopener">Liliana Leal Lugo</a></div>
+            <div class="dato__clave">Informes e inscripciones · Congreso 2027</div>
+            <div class="dato__valor">WhatsApp <a href="https://wa.me/573103727710" target="_blank" rel="noopener">310 372 7710</a><br>
+              <a href="mailto:gerencia@movilidadalderecho.com">gerencia@movilidadalderecho.com</a></div>
           </div>
         </div>
       </div>
@@ -319,15 +529,35 @@
       <div>
         Cra 51D #67-44, piso 3 · Medellín, Colombia<br>
         <a href="mailto:lilianalealabogados@gmail.com">lilianalealabogados@gmail.com</a> ·
-        <a href="tel:+573103727710">+57 310 372 7710</a> ·
-        <a href="https://www.linkedin.com/in/liliana-leal-lugo/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="tel:+573103727710">+57 310 372 7710</a><br>
+        <a href="#congreso">Congreso Nacional de Transporte Especial 2027 · 25 y 26 de febrero · Medellín</a> ·
+        <a href="blog.html">Blog</a>
       </div>
     </div>
     <div class="pie__nota">
-      © 2026 Gremio Empresarial Nacional de Transporte GENTE — NIT 901149464. Maqueta de propuesta.
+      © 2026 Gremio Empresarial Nacional de Transporte GENTE — NIT 901149464.
     </div>
   </div>
 </footer>
+
+<script>
+/* Marca la tarifa de inscripción vigente según la fecha de hoy (sin cuenta regresiva). */
+(function () {
+  try {
+    var hoy = new Date(); hoy.setHours(0,0,0,0);
+    document.querySelectorAll('.tarifa[data-hasta], .tarifa[data-desde]').forEach(function (t) {
+      var hasta = t.getAttribute('data-hasta'), desde = t.getAttribute('data-desde');
+      var vigente = false;
+      if (hasta) vigente = hoy <= new Date(hasta + 'T23:59:59');
+      if (desde) vigente = hoy >= new Date(desde + 'T00:00:00');
+      if (vigente) {
+        t.classList.add('tarifa--vigente');
+        var e = t.querySelector('.tarifa__estado'); if (e) e.hidden = false;
+      }
+    });
+  } catch (e) {}
+})();
+</script>
 
 </body>
 </html>

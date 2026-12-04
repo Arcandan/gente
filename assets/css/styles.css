@@ -187,44 +187,229 @@ h3{font-size:1.15rem}
 }
 
 /* ============================================================
-   CARRUSEL DE EMPRESAS AGREMIADAS (marquesina CSS pura)
+   HERO: pieza gráfica de la diseñadora (imagen de referencia)
    ============================================================ */
-.seccion--agremiados{padding:72px 0;background:#fff;border-top:1px solid var(--gris-100);border-bottom:1px solid var(--gris-100)}
-.seccion__intro--centrado{margin-left:auto;margin-right:auto;text-align:center;margin-bottom:34px}
+.hero{background:var(--azul-tinta)}
+.hero__enlace{display:block;max-width:1600px;margin:0 auto}
+.hero__enlace:hover{text-decoration:none}
+.hero img{width:100%;height:auto;display:block}
 
-.marquesina{
-  position:relative;overflow:hidden;padding:8px 0;
-  /* difuminado en los bordes para que el corte no se vea abrupto */
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
-          mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+/* ---------- Subpágina de expositores ---------- */
+.cifras--plano{margin-top:40px}
+.cupos{text-align:center;margin:26px 0 0}
+.cupos__sello{
+  display:inline-block;background:var(--azul-marino);color:#fff;font-weight:800;letter-spacing:.12em;
+  text-transform:uppercase;font-size:.85rem;padding:8px 20px;border-radius:10px;transform:rotate(-3deg);
+  box-shadow:0 4px 14px rgba(27,46,82,.25)
 }
-.marquesina__pista{display:flex;width:max-content;animation:desplazar 42s linear infinite}
-.marquesina:hover .marquesina__pista{animation-play-state:paused}
-.marquesina__grupo{display:flex;align-items:center;gap:26px;margin:0;padding:0 13px;list-style:none}
+.menu .menu__actual{border-bottom:3px solid var(--ambar);padding-bottom:2px}
+a.marca{color:inherit}
+a.marca:hover{text-decoration:none}
 
-.marquesina__item{
-  flex:0 0 auto;width:230px;height:104px;background:#fff;
-  border:1px solid var(--gris-100);border-radius:var(--radio);
-  display:flex;align-items:center;justify-content:center;padding:16px 20px;
-  box-shadow:0 2px 10px rgba(27,46,82,.06);transition:.25s
+/* ============================================================
+   INTEGRACIÓN: CONGRESO NACIONAL DE TRANSPORTE ESPECIAL 2027
+   ============================================================ */
+
+/* ---------- Cinta de anuncio ---------- */
+.anuncio{background:var(--azul-tinta);text-align:center;font-size:.88rem}
+.anuncio a{display:block;padding:9px 20px;color:#fff}
+.anuncio a:hover{text-decoration:none;background:rgba(255,255,255,.06)}
+.anuncio b{color:var(--ambar)}
+.anuncio span{color:rgba(255,255,255,.85)}
+.anuncio__ir{margin-left:6px;color:var(--cian)!important;font-weight:600}
+
+/* ---------- Menú: enlace destacado y botón móvil ---------- */
+.menu .menu__congreso{
+  background:rgba(224,138,43,.14);color:var(--ambar-oscuro);padding:5px 12px;border-radius:999px
 }
-.marquesina__item img{max-height:62px;width:auto;filter:grayscale(1);opacity:.62;transition:.25s}
-.marquesina__item:hover{border-color:var(--azul-claro);box-shadow:var(--sombra);transform:translateY(-3px)}
-.marquesina__item:hover img{filter:none;opacity:1}
+.menu .menu__congreso:hover{background:var(--ambar);color:#221503;text-decoration:none}
+.boton--movil{display:none;padding:9px 18px;font-size:.88rem}
 
-@keyframes desplazar{
-  from{transform:translateX(0)}
-  to  {transform:translateX(-50%)}
+/* ---------- Tarjeta del evento (portada) ---------- */
+.evento{
+  background:#fff;color:var(--texto);border-radius:var(--radio);padding:30px 28px;
+  box-shadow:0 18px 50px rgba(0,0,0,.28);border-top:6px solid var(--ambar);max-width:380px;margin:0 auto
+}
+.evento__etiqueta{
+  display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:700;color:var(--ambar-oscuro);margin-bottom:14px;line-height:1.4
+}
+.evento__fecha{font-size:1.25rem;color:var(--azul-marino);line-height:1.2}
+.evento__fecha b{display:block;font-size:2.7rem;font-weight:800;color:var(--azul-inst);line-height:1.05}
+.evento__lugar{margin-top:8px;font-weight:600;color:var(--gris-600)}
+.evento__lema{margin:16px 0 20px;padding-left:14px;border-left:3px solid var(--cian);color:var(--texto)!important;font-size:.98rem!important;font-style:italic}
+
+/* ---------- Sección congreso ---------- */
+.seccion--congreso{background:#fff}
+.rejilla--4{grid-template-columns:repeat(4,1fr)}
+.subtitulo{margin:48px 0 18px;font-size:1.3rem}
+
+.ruta{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:paso}
+.ruta__paso{
+  position:relative;background:var(--gris-050);border-radius:var(--radio);padding:26px 22px 22px;
+  border-top:4px solid var(--azul-medio)
+}
+.ruta__paso--opcional{border-top-color:var(--ambar);background:#fff;border:1px dashed var(--gris-300);border-top:4px solid var(--ambar)}
+.ruta__fecha{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--azul-inst);margin-bottom:6px}
+.ruta__paso h4{margin:0 0 6px;font-size:1.15rem;color:var(--azul-marino)}
+.ruta__paso p{margin:0;font-size:.95rem;color:var(--gris-600)}
+
+.autoridades{
+  margin-top:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;
+  background:var(--gris-050);border-left:4px solid var(--cian);border-radius:var(--radio);padding:28px 30px
+}
+.autoridades h3{margin-bottom:6px}
+.autoridades p{margin:0;color:var(--gris-600);font-size:.97rem}
+.autoridades__lista{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.autoridades__lista li{
+  background:#fff;border:1px solid var(--gris-100);border-radius:999px;padding:7px 16px;
+  font-size:.88rem;font-weight:600;color:var(--azul-marino)
 }
 
-/* Accesibilidad: sin movimiento -> rejilla estática desplazable */
-@media (prefers-reduced-motion:reduce){
-  .marquesina__pista{animation:none;width:100%;overflow-x:auto;flex-wrap:wrap;justify-content:center}
-  .marquesina__grupo[aria-hidden="true"]{display:none}
-  .marquesina__grupo{flex-wrap:wrap;justify-content:center}
+/* ---------- Inscripción y tarifas ---------- */
+.tarifas{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tarifa{
+  position:relative;background:#fff;border:1px solid var(--gris-100);border-radius:var(--radio);
+  padding:28px 24px 24px;box-shadow:var(--sombra);text-align:center
+}
+.tarifa h3{font-size:1.05rem;margin-bottom:10px}
+.tarifa__valor{font-size:2.3rem;font-weight:800;color:var(--azul-inst);line-height:1.1}
+.tarifa__nota{margin-top:8px;font-size:.9rem;color:var(--gris-600)}
+.tarifa--vigente{border:2px solid var(--ambar);box-shadow:0 8px 28px rgba(224,138,43,.22)}
+.tarifa__estado{
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--ambar);color:#221503;
+  font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;white-space:nowrap
+}
+.tarifa--extra{background:var(--gris-050);box-shadow:none}
+.tarifas--hab .tarifa__valor{font-size:1.9rem}
+
+.incluye{margin-top:32px;background:#fff;border:1px solid var(--gris-100);border-radius:var(--radio);padding:28px 30px;box-shadow:var(--sombra)}
+.incluye h3{margin-bottom:12px}
+.incluye--2col{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;margin-top:28px}
+.incluye--2col h3{min-height:1.4em}
+.lista-ok{list-style:none;margin:0;padding:0}
+.lista-ok li{position:relative;padding-left:28px;margin-bottom:10px;font-size:.98rem}
+.lista-ok li::before{
+  content:"";position:absolute;left:2px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--azul-medio);box-shadow:0 0 0 4px rgba(76,126,191,.18)
+}
+.incluye__acciones{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.incluye__contacto{margin:14px 0 0;font-size:.9rem;color:var(--gris-600)}
+.nota{margin:18px 0 0;color:var(--gris-600);font-size:.95rem}
+
+/* ---------- Galería de la sede ---------- */
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.galeria figure{margin:0;position:relative;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);background:var(--gris-100)}
+.galeria img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;color:#fff;font-size:.85rem;font-weight:600;
+  background:linear-gradient(transparent,rgba(15,27,45,.72))
+}
+
+/* ---------- Cierre del congreso ---------- */
+.seccion--cierre{padding:0 0 72px;background:#fff}
+.cierre{
+  background:linear-gradient(120deg,var(--azul-tinta),var(--azul-marino));color:#fff;border-radius:var(--radio);
+  padding:44px 48px;display:grid;grid-template-columns:1.4fr .6fr;gap:32px;align-items:center
+}
+.cierre h2{color:#fff;margin-bottom:10px}
+.cierre p{margin:0 0 12px;color:rgba(255,255,255,.9)}
+.cierre__firma{font-size:.9rem;color:var(--cian)!important;margin:16px 0 0!important}
+.cierre__acciones{display:flex;flex-direction:column;gap:12px;align-items:stretch;text-align:center}
+
+/* ---------- Enlaces de apoyo en otras secciones ---------- */
+.peticion__congreso{padding-top:14px;border-top:1px solid rgba(255,255,255,.22)}
+.peticion__congreso a{color:var(--cian);font-weight:700}
+.dato--congreso{
+  background:#fff;border:1px solid var(--gris-100);border-left:4px solid var(--ambar);
+  border-radius:var(--radio);padding:14px 16px;margin-top:24px
+}
+.dato--congreso .dato__icono{background:rgba(224,138,43,.14);color:var(--ambar-oscuro)}
+
+/* ---------- Adaptable (congreso) ---------- */
+@media (max-width:960px){
+  .evento{text-align:left}
+  .rejilla--4{grid-template-columns:1fr 1fr}
+  .ruta,.tarifas{grid-template-columns:1fr}
+  .tarifas .tarifa{text-align:left}
+  .autoridades,.cierre,.incluye--2col{grid-template-columns:1fr}
+  .galeria{grid-template-columns:1fr 1fr}
+  .cierre{padding:32px}
+  .cierre__acciones{flex-direction:row;flex-wrap:wrap}
+  .incluye--2col h3{display:none}
 }
 @media (max-width:640px){
-  .marquesina__item{width:180px;height:88px}
-  .marquesina__item img{max-height:50px}
-  .marquesina__pista{animation-duration:30s}
+  .boton--movil{display:inline-block}
+  .anuncio__ir{display:block;margin-left:0}
+  .rejilla--4{grid-template-columns:1fr}
+  .galeria{grid-template-columns:1fr}
+  .incluye{padding:22px}
+  .tarifa__valor{font-size:2rem}
+}
+
+
+/* ============================================================
+   BLOG (página propia + referencia en el inicio) — EN CONSTRUCCIÓN
+   Tablero informativo: espacios vacíos, sin contenido inventado.
+   ============================================================ */
+.menu .menu__actual{border-bottom:3px solid var(--ambar);padding-bottom:2px}
+
+.portada--interna{padding:64px 0 56px}
+.portada--interna h1{margin:0}
+
+.construccion__sello{
+  display:inline-block;background:rgba(224,138,43,.14);color:var(--ambar-oscuro);
+  font-weight:800;font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase;
+  padding:10px 22px;border-radius:999px;border:2px solid var(--ambar)
+}
+
+.tablero{
+  position:relative;background:var(--azul-tinta);border-radius:var(--radio);padding:34px;
+  border:10px solid var(--azul-medio);box-shadow:var(--sombra), inset 0 0 40px rgba(0,0,0,.28);
+  min-height:420px
+}
+.tablero__rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.aviso{
+  position:relative;aspect-ratio:4/3;background:rgba(255,255,255,.07);border:2px dashed rgba(255,255,255,.28);
+  border-radius:8px
+}
+.aviso::before{
+  content:"";position:absolute;top:-9px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;
+  background:var(--ambar);box-shadow:0 2px 4px rgba(0,0,0,.4)
+}
+.tablero__sello{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);white-space:nowrap
+}
+.tablero__volver{text-align:center;margin:28px 0 0}
+
+/* Referencia en el inicio */
+.seccion--blog{padding:56px 0;background:#fff;border-top:1px solid var(--gris-100)}
+.blog-ref{
+  display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+  background:var(--gris-050);border:1px solid var(--gris-100);border-left:4px solid var(--ambar);
+  border-radius:var(--radio);padding:28px 30px
+}
+.blog-ref h2{margin:0 0 12px}
+.blog-ref__texto{flex:0 0 auto}
+.mini-tablero{
+  flex:1 1 260px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:420px;
+  background:var(--azul-tinta);border:6px solid var(--azul-medio);border-radius:10px;padding:18px 16px 14px
+}
+.mini-tablero .aviso{aspect-ratio:4/3;border-width:1.5px}
+.mini-tablero .aviso::before{width:10px;height:10px;margin-left:-5px;top:-6px}
+
+/* Menú: cabe en una sola fila con el enlace Blog */
+.menu{gap:16px;flex-wrap:nowrap}
+.menu a{font-size:.92rem;white-space:nowrap}
+.menu .boton{padding:9px 18px}
+@media (max-width:1100px){.menu{gap:12px}.menu a{font-size:.86rem}.marca__texto{display:none}}
+
+@media (max-width:640px){
+  .portada--interna{padding:44px 0 38px}
+  .blog-ref{padding:22px}
+  .tablero{padding:24px 16px;border-width:7px;min-height:0}
+  .tablero__rejilla{grid-template-columns:1fr 1fr;gap:20px 14px}
+  .tablero__sello{font-size:.9rem;padding:8px 16px}
+  .mini-tablero{max-width:none}
 }
