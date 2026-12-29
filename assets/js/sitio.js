@@ -85,6 +85,21 @@
     });
   });
 
+  /* ---------- Redes flotantes ---------- */
+  todos(".redes-flotante").forEach(function (r) {
+    var b = r.querySelector("button");
+    function poner(abierto) {
+      r.classList.toggle("es-abierto", abierto);
+      b.setAttribute("aria-expanded", abierto ? "true" : "false");
+      b.setAttribute("aria-label", abierto ? "Cerrar redes sociales" : "Ver nuestras redes sociales");
+    }
+    b.addEventListener("click", function () { poner(!r.classList.contains("es-abierto")); });
+    document.addEventListener("click", function (e) { if (!r.contains(e.target)) poner(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && r.classList.contains("es-abierto")) { poner(false); b.focus(); }
+    });
+  });
+
   /* ---------- Panel de correo ---------- */
   var panel = document.getElementById("panel-correo"), form = document.getElementById("form-correo");
   if (!panel || !form || !panel.showModal) return; /* sin soporte: el enlace abre el correo del equipo */
