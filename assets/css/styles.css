@@ -413,3 +413,155 @@ a.marca:hover{text-decoration:none}
   .tablero__sello{font-size:.9rem;padding:8px 16px}
   .mini-tablero{max-width:none}
 }
+
+
+/* ============================================================
+   ACTUALIZACIÓN 29-DIC-2026: I CONGRESO, CARRUSEL Y CONTACTO
+   ============================================================ */
+html{scroll-padding-top:140px}
+.fijo{position:sticky;top:0;z-index:50}
+.fijo .cabecera{position:static}
+.romano{color:var(--ambar);font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.12em;line-height:1}
+
+/* ---------- Banner rotativo ---------- */
+.carrusel{position:relative;background:var(--azul-tinta);color:#fff;overflow:hidden}
+.carrusel__pista{display:grid}
+.slide{
+  grid-area:1/1;display:flex;align-items:center;min-height:540px;padding:64px 0 88px;
+  opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;background-size:cover;background-position:center
+}
+.slide.es-activo{opacity:1;visibility:visible}
+.slide--1{background-image:linear-gradient(90deg,rgba(27,46,82,.96) 0%,rgba(27,46,82,.86) 48%,rgba(18,95,148,.45) 100%),url("../img/congreso/salon-1.jpg")}
+.slide--2{background-image:linear-gradient(90deg,rgba(18,95,148,.97) 0%,rgba(18,95,148,.86) 48%,rgba(27,46,82,.45) 100%),url("../img/congreso/salon-2.jpg")}
+.slide--3{background-image:linear-gradient(90deg,rgba(27,46,82,.97) 0%,rgba(50,80,141,.88) 50%,rgba(50,80,141,.5) 100%),url("../img/congreso/restaurante.jpg")}
+.slide__texto{width:100%;max-width:var(--max);margin:0 auto;padding:0 76px}
+.slide__texto>*{max-width:720px}
+.slide h1,.slide h2{color:#fff;font-size:3rem;line-height:1.12;margin:0 0 14px}
+.slide p{font-size:1.15rem;color:rgba(255,255,255,.93);margin:0 0 18px}
+.slide__etiqueta{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;
+  padding:6px 16px;margin-bottom:18px;font-size:.86rem;font-weight:700
+}
+.slide .slide__primero{color:var(--ambar);font-weight:700;font-size:1.2rem;margin-bottom:10px}
+.slide__acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.carrusel__flecha{
+  position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;cursor:pointer;
+  border:1px solid rgba(255,255,255,.45);background:rgba(15,27,45,.45);color:#fff;font:400 2rem/1 Arial,sans-serif;padding:0 0 5px
+}
+.carrusel__flecha:hover{background:var(--ambar);color:#221503}
+.carrusel__flecha--prev{left:18px}.carrusel__flecha--next{right:18px}
+.carrusel__puntos{position:absolute;left:0;right:0;bottom:24px;display:flex;justify-content:center;gap:4px}
+.carrusel__puntos button{width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.carrusel__puntos button::before{content:"";width:12px;height:12px;border-radius:999px;background:rgba(255,255,255,.5);transition:.2s}
+.carrusel__puntos button[aria-current=true]::before{width:28px;background:var(--ambar)}
+.carrusel button:focus-visible,.pestanas button:focus-visible,.canal:focus-visible,.redes a:focus-visible,.wa-flotante:focus-visible{outline:3px solid var(--cian);outline-offset:3px}
+
+/* ---------- Cifras (6) ---------- */
+.cifras--6{grid-template-columns:repeat(6,1fr);gap:14px;margin-top:36px}
+.cifras--6 .cifra{padding:22px 12px}
+
+/* ---------- Quiénes somos ---------- */
+.quienes{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;margin-bottom:40px}
+.quienes .seccion__intro{margin:0}
+.quienes__logos{display:flex;align-items:center;justify-content:center;gap:36px}
+.quienes__logos img{height:84px;width:auto;max-width:46%;object-fit:contain}
+
+/* ---------- Congreso ---------- */
+.seccion__intro .lema{font-size:1.25rem;font-weight:600;color:var(--azul-inst);margin-bottom:12px}
+.ejes{list-style:none;counter-reset:eje;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.ejes li{counter-increment:eje;display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--gris-100);font-weight:600}
+.ejes li::before{content:counter(eje);flex:0 0 30px;height:30px;border-radius:50%;background:var(--azul-inst);color:#fff;display:grid;place-items:center;font-size:.9rem}
+.entregable{margin-top:36px;background:rgba(224,138,43,.1);border:2px solid var(--ambar);border-radius:var(--radio);padding:28px 30px}
+.entregable p{margin:0;font-size:1.2rem;font-weight:600;color:var(--azul-tinta)}
+.ruta__paso .ruta__hora{font-weight:700;color:var(--ambar-oscuro);margin-bottom:6px}
+
+/* ---------- Sede ---------- */
+.seccion__intro .direccion{color:var(--texto);margin-bottom:16px}
+.direccion .boton{margin-top:10px}
+.convenio{background:var(--gris-050);border-left:4px solid var(--ambar);border-radius:var(--radio);padding:16px 20px;margin:0 0 24px}
+.aclaracion{margin:18px 0 0;color:var(--gris-600);font-size:.95rem}
+
+/* ---------- Pestañas del diagnóstico ---------- */
+.pestanas__lista{display:none}
+.pestanas.es-lista .pestanas__lista{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.pestanas__lista button{font:inherit;font-weight:700;font-size:.95rem;padding:12px 20px;border-radius:999px;border:2px solid var(--azul-medio);background:#fff;color:var(--azul-marino);cursor:pointer}
+.pestanas__lista button span{font-size:.8rem;opacity:.75;margin-left:4px}
+.pestanas__lista button[aria-selected=true]{background:var(--azul-marino);border-color:var(--azul-marino);color:#fff}
+.pestanas__panel{margin-bottom:22px}
+
+/* ---------- Canales de atención ---------- */
+.canales{display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:16px}
+#contacto .canales{margin-bottom:44px}
+.canales__titulo{margin:28px 0 14px}
+.canal{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--gris-100);border-radius:var(--radio);padding:16px 18px;color:var(--texto);box-shadow:var(--sombra);font-size:.95rem;min-width:0}
+.canal>span:last-child{min-width:0;overflow-wrap:anywhere;line-height:1.4}
+.canal b{display:block;color:var(--azul-marino)}
+.canal:hover{border-color:var(--azul-medio);text-decoration:none}
+.canal__icono{flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.canal svg{width:24px;height:24px;fill:currentColor}
+.canal--wa .canal__icono{background:#128C4B}.canal--gmail .canal__icono{background:#C5362B}.canal--tel .canal__icono{background:var(--azul-inst)}
+
+/* ---------- Pie con redes ---------- */
+.pie__cols{display:grid;grid-template-columns:auto 1.2fr 1.35fr .8fr;gap:34px}
+.pie h3{color:#fff;font-size:.95rem;margin:0 0 8px}
+.pie__cols a{overflow-wrap:anywhere}
+.redes{display:flex;gap:8px;margin-top:18px}
+.redes a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:grid;place-items:center;color:#fff}
+.redes a:hover{background:var(--ambar);border-color:var(--ambar);color:#221503}
+.redes svg{width:19px;height:19px;fill:currentColor}
+
+/* ---------- WhatsApp flotante ---------- */
+.wa-flotante{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.wa-flotante:hover{background:#128C4B}
+.wa-flotante svg{width:32px;height:32px;fill:currentColor}
+.pie{padding-bottom:92px}
+
+/* ---------- Panel de correo ---------- */
+.correo{border:0;border-radius:var(--radio);padding:0;width:min(560px,calc(100vw - 28px));max-height:calc(100dvh - 28px);box-shadow:0 24px 70px rgba(0,0,0,.4);color:var(--texto)}
+.correo::backdrop{background:rgba(15,27,45,.62)}
+.correo form{position:relative;padding:28px}
+.correo h2{font-size:1.45rem;margin:0 40px 4px 0}
+.correo__para{margin:0 0 14px;font-size:.9rem;color:var(--gris-600);overflow-wrap:anywhere}
+.correo label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}
+.correo input,.correo textarea{width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #8794a8;border-radius:8px;background:#fff;color:inherit}
+.correo input:focus,.correo textarea:focus{outline:3px solid var(--cian);border-color:var(--azul-inst)}
+.correo [aria-invalid=true]{border-color:var(--terracota)}
+.correo__fila{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.correo .correo__trampa{position:absolute;left:-9999px;width:1px;height:1px}
+.correo__cerrar{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:var(--gris-050);font-size:1.6rem;line-height:1;cursor:pointer;color:var(--texto)}
+.correo__estado{min-height:1.5em;margin:12px 0;font-size:.93rem;font-weight:600}
+.correo__estado.es-error{color:#A33A23}.correo__estado.es-ok{color:#0f7440}
+.correo .boton{cursor:pointer;font-family:inherit}
+.correo .boton[disabled]{opacity:.6;cursor:wait}
+.correo__otros{margin:16px 0 0;font-size:.9rem}
+.correo__otros button{font:inherit;font-weight:700;border:0;background:none;padding:6px 2px;color:var(--azul-inst);text-decoration:underline;cursor:pointer}
+.correo__aviso{margin:10px 0 0;font-size:.8rem;color:var(--gris-600)}
+.aviso-copia{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:70;background:var(--azul-tinta);color:#fff;padding:12px 20px;border-radius:999px;font-size:.92rem;font-weight:600;opacity:0;visibility:hidden;transition:.25s;white-space:nowrap}
+.aviso-copia.es-visible{opacity:1;visibility:visible}
+
+@media (max-width:960px){
+  .slide__texto{padding:0 70px}
+  .slide h1,.slide h2{font-size:2.3rem}
+  .cifras--6{grid-template-columns:repeat(3,1fr)}
+  .quienes,.canales{grid-template-columns:1fr}
+  .pie__cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  html{scroll-padding-top:150px}
+  .slide{min-height:560px;padding:40px 0 92px;align-items:flex-start}
+  .slide__texto{padding:0 22px}
+  .slide h1,.slide h2{font-size:1.95rem}
+  .slide p{font-size:1.03rem}
+  .slide__acciones .boton{width:100%;text-align:center}
+  .carrusel__flecha{top:auto;bottom:16px;transform:none;width:44px;height:44px}
+  .cifras--6{grid-template-columns:1fr 1fr}
+  .quienes__logos{gap:20px}.quienes__logos img{height:60px}
+  .ejes,.pie__cols,.correo__fila{grid-template-columns:1fr}
+  .correo__fila{gap:0}.correo form{padding:22px 18px}
+  .pestanas__lista button{width:100%;text-align:left}
+  .marca img{height:46px}
+}
+@media (prefers-reduced-motion:reduce){.slide,.aviso-copia{transition:none}html{scroll-behavior:auto}}
+.menu .boton--primario{color:#221503}
+.menu .boton--primario:hover{color:#fff}
+.anuncio .romano{color:var(--ambar);font-size:1.25em}

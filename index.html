@@ -3,103 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GENTE — Propuesta con Congreso 2027</title>
-<meta name="description" content="Gremio Empresarial Nacional de Transporte GENTE. 120 empresas agremiadas y más de 20 años defendiendo el Transporte Terrestre Automotor Especial en Colombia. Congreso Nacional de Transporte Especial 2027: 25 y 26 de febrero, Hotel Dorado La 70, Medellín.">
+<title>GENTE — I Congreso Nacional de Transporte Especial 2027</title>
+<meta name="description" content="Gremio Empresarial Nacional de Transporte GENTE. 120 empresas agremiadas y más de 20 años defendiendo el Transporte Terrestre Automotor Especial en Colombia. I Congreso Nacional de Transporte Especial 2027: 25 y 26 de febrero, Hotel Dorado La 70, Medellín.">
 <link rel="icon" type="image/png" href="assets/img/isotipo-gente.png">
 <link rel="stylesheet" href="assets/css/styles.css">
 <link rel="stylesheet" href="assets/css/blog.css">
 </head>
 <body>
 
-<!-- ======================= CINTA DE ANUNCIO (INTEGRACIÓN CONGRESO) ======================= -->
+<!-- ======================= BARRA SUPERIOR Y MENÚ (FIJOS) ======================= -->
+<div class="fijo">
 <div class="anuncio">
-  <a href="#congreso">
-    <b>Congreso Nacional de Transporte Especial 2027</b>
-    <span>· 25 y 26 de febrero · Hotel Dorado La 70, Medellín</span>
-    <span class="anuncio__ir">Ver programa e inscripción →</span>
+  <a href="https://forms.gle/Ah5NQULK3eYsbvFH7" target="_blank" rel="noopener">
+    <b><span class="romano">I</span> Congreso Nacional de Transporte Especial 2027</b>
+    <span>· 25 y 26 de febrero · Medellín</span>
+    <span class="anuncio__ir">Inscríbete aquí →</span>
   </a>
 </div>
-
-<!-- ======================= ENCABEZADO ======================= -->
 <header class="cabecera">
   <div class="cabecera__fila">
-    <div class="marca">
+    <a class="marca" href="index.html" aria-label="GENTE, ir al inicio">
       <img src="assets/img/logo-gente.png" alt="Logotipo GENTE — Gremio Empresarial Nacional de Transporte">
       <span class="marca__texto">Gremio Empresarial<br>Nacional de Transporte</span>
-    </div>
-    <nav class="menu">
+    </a>
+    <nav class="menu" aria-label="Menú principal">
       <a href="#gremio">El gremio</a>
-      <a class="menu__congreso" href="#congreso">Congreso 2027</a>
+      <a class="menu__congreso" href="#congreso">I Congreso 2027</a>
       <a href="expositores.html">Expositores</a>
       <a href="#problematica">Problemática</a>
-      <a href="#peticion">Nuestra petición</a>
       <a href="blog.html">Blog</a>
       <a href="#contacto">Contacto</a>
-      <a class="boton boton--linea" href="#contacto">Afíliese</a>
+      <a class="boton boton--primario" href="https://forms.gle/Ah5NQULK3eYsbvFH7" target="_blank" rel="noopener">Inscríbete</a>
     </nav>
     <!-- Visible solo en pantallas pequeñas, donde el menú se oculta -->
-    <a class="boton boton--primario boton--movil" href="#inscripcion">Inscripción</a>
+    <a class="boton boton--primario boton--movil" href="https://forms.gle/Ah5NQULK3eYsbvFH7" target="_blank" rel="noopener">Inscríbete</a>
   </div>
 </header>
+</div>
 
-<!-- ======================= HERO (PIEZA GRÁFICA DE LA DISEÑADORA) ======================= -->
-<!-- Imagen de referencia entregada por la diseñadora: assets/img/congreso/hero-congreso.jpg -->
-<section class="hero" aria-label="Congreso Nacional de Transporte Especial 2027">
-  <a class="hero__enlace" href="#inscripcion">
-    <img src="assets/img/congreso/hero-congreso.jpg" width="1600" height="853"
-         alt="Congreso Nacional de Transporte Especial 2027. Medellín, Hotel Dorado La 70, 25 y 26 de febrero de 2027. Inscripción anticipada $470.000 hasta el 10 de diciembre. Informes: 324 359 19 43, gerencia@movilidadalderecho.com">
-  </a>
-</section>
-
-<!-- ======================= PORTADA ======================= -->
-<section class="portada">
-  <div class="portada__grid">
-    <div>
-      <span class="etiqueta" style="color:var(--cian)">Transporte Terrestre Automotor Especial</span>
-      <h1>La voz del transporte especial legalmente constituido en Colombia</h1>
-      <p>Representamos a 120 empresas agremiadas con más de 20 años defendiendo los
-         intereses del sector que sostiene el turismo, la educación y la movilidad
-         empresarial del país.</p>
-      <div class="portada__acciones">
-        <a class="boton boton--primario" href="#inscripcion">Inscríbase al Congreso 2027</a>
-        <a class="boton boton--secundario" href="#peticion">Conozca nuestra petición</a>
-        <a class="boton boton--secundario" href="#problematica">Los 11 puntos críticos</a>
-        <a class="boton boton--secundario" href="expositores.html">Quiero ser expositor</a>
+<!-- ======================= BANNER ROTATIVO (3 SLIDES) ======================= -->
+<!-- Para usar las piezas de la diseñadora: cambiar la imagen de fondo de cada slide en styles.css (.slide--1, .slide--2, .slide--3) -->
+<section class="carrusel" id="inicio" aria-roledescription="carrusel" aria-label="I Congreso Nacional de Transporte Especial 2027">
+  <div class="carrusel__pista">
+    <article class="slide slide--1 es-activo" role="group" aria-roledescription="slide" aria-label="1 de 3">
+      <div class="slide__texto">
+        <span class="slide__etiqueta">25 y 26 de febrero de 2027 · Medellín</span>
+        <h1><span class="romano">I</span> Congreso Nacional de Transporte Especial 2027</h1>
+        <p class="slide__primero">Primer Congreso Nacional de Transporte Especial</p>
+        <p>«Un sector, una visión, un mismo camino».<br>8:30 a. m. – 6:30 p. m. · Hotel Dorado La 70.</p>
+        <div class="slide__acciones">
+          <a class="boton boton--primario" href="https://forms.gle/Ah5NQULK3eYsbvFH7" target="_blank" rel="noopener">Inscríbete aquí</a>
+          <a class="boton boton--secundario" href="#congreso">Ver programa</a>
+        </div>
       </div>
-    </div>
-    <div>
-      <!-- Tarjeta del congreso: reemplaza al sello (el logo ya está en el encabezado y el pie) -->
-      <aside class="evento" aria-label="Congreso Nacional de Transporte Especial 2027">
-        <span class="evento__etiqueta">Congreso Nacional de<br>Transporte Especial 2027</span>
-        <div class="evento__fecha"><b>25 y 26</b> de febrero de 2027</div>
-        <div class="evento__lugar">Hotel Dorado La 70 · Medellín</div>
-        <p class="evento__lema">“El sector necesita que nos pongamos de acuerdo sobre lo importante”</p>
-        <a class="boton boton--primario" href="#congreso">Ver programa</a>
-      </aside>
-    </div>
+    </article>
+    <article class="slide slide--2" role="group" aria-roledescription="slide" aria-label="2 de 3">
+      <div class="slide__texto">
+        <span class="slide__etiqueta">Cupos limitados</span>
+        <h2>Conecta tu marca con 200 tomadores de decisión</h2>
+        <p>10 stands comerciales (2×3 m) y 13 espacios para pendones con cubrimiento audiovisual editado.</p>
+        <div class="slide__acciones"><a class="boton boton--primario" href="expositores.html">Regístrate aquí como expositor</a></div>
+      </div>
+    </article>
+    <article class="slide slide--3" role="group" aria-roledescription="slide" aria-label="3 de 3">
+      <div class="slide__texto">
+        <span class="slide__etiqueta">Agenda académica y gremial</span>
+        <h2>Dos días para construir acuerdos reales</h2>
+        <p>Conferencias académicas (PESV, laboral, tributario), diálogo con autoridades, mesas regionales, rueda de negocios y lanzamiento de «Soy amigo del ciclista».</p>
+        <div class="slide__acciones"><a class="boton boton--primario" href="#congreso">Conoce la programación</a></div>
+      </div>
+    </article>
+  </div>
+  <button class="carrusel__flecha carrusel__flecha--prev" type="button" aria-label="Slide anterior">‹</button>
+  <button class="carrusel__flecha carrusel__flecha--next" type="button" aria-label="Slide siguiente">›</button>
+  <div class="carrusel__puntos">
+    <button type="button" aria-label="Ir al slide 1" aria-current="true"></button><button type="button" aria-label="Ir al slide 2"></button><button type="button" aria-label="Ir al slide 3"></button>
   </div>
 </section>
 
 <!-- ======================= CIFRAS ======================= -->
 <div class="contenedor">
-  <div class="cifras">
+  <div class="cifras cifras--6">
     <div class="cifra"><div class="cifra__numero">120</div><div class="cifra__texto">Empresas agremiadas</div></div>
-    <div class="cifra"><div class="cifra__numero">+20</div><div class="cifra__texto">Años de representación gremial</div></div>
-    <div class="cifra"><div class="cifra__numero">2</div><div class="cifra__texto">Agremiaciones: GENTE y ASONALTET</div></div>
-    <div class="cifra"><div class="cifra__numero">11</div><div class="cifra__texto">Puntos críticos documentados</div></div>
+    <div class="cifra"><div class="cifra__numero">+20</div><div class="cifra__texto">Años de experiencia</div></div>
+    <div class="cifra"><div class="cifra__numero">2</div><div class="cifra__texto">Agremiaciones unidas: GENTE y ASONALTET</div></div>
+    <div class="cifra"><div class="cifra__numero">11</div><div class="cifra__texto">Puntos críticos diagnosticados</div></div>
+    <div class="cifra"><div class="cifra__numero">200</div><div class="cifra__texto">Asistentes esperados al I Congreso</div></div>
+    <div class="cifra"><div class="cifra__numero">10</div><div class="cifra__texto">Stands comerciales</div></div>
   </div>
 </div>
 
 <!-- ======================= EL GREMIO ======================= -->
 <section class="seccion" id="gremio">
   <div class="contenedor">
-    <div class="seccion__intro">
-      <span class="etiqueta">Quiénes somos</span>
-      <h2>Un gremio que representa al transporte formal</h2>
-      <p>El Gremio Empresarial Nacional de Transporte GENTE (NIT 901149464) y la agremiación
-         ASONALTET (NIT 830.023.109-4) agrupan a las empresas de Transporte Terrestre Automotor
-         Especial que operan dentro de la legalidad, cumpliendo estándares de seguridad,
-         obligaciones tributarias y exigencias normativas.</p>
+    <div class="quienes">
+      <div class="seccion__intro">
+        <span class="etiqueta">Quiénes somos</span>
+        <h2>Un gremio que representa al transporte formal</h2>
+        <p>GENTE y ASONALTET son la voz del transporte especial legalmente constituido en Colombia:
+           empresas que operan dentro de la legalidad, con seguridad y al día en sus obligaciones.</p>
+      </div>
+      <div class="quienes__logos">
+        <img src="assets/img/logo-gente-horizontal.png" alt="GENTE — Gremio Empresarial Nacional de Transporte">
+        <img src="assets/img/logo-asonaltet.png" alt="ASONALTET">
+      </div>
     </div>
 
     <div class="rejilla">
@@ -117,7 +124,7 @@
         <h3>Construcción de soluciones</h3>
         <p>Participación técnica en mesas de trabajo para estructurar hojas de ruta
            normativas y operativas de corto y mediano plazo.</p>
-        <p><a href="#congreso">El Congreso 2027, espacio para construirlas →</a></p>
+        <p><a href="#congreso">El I Congreso 2027, espacio para construirlas →</a></p>
       </article>
     </div>
   </div>
@@ -127,17 +134,18 @@
 <section class="seccion seccion--congreso" id="congreso">
   <div class="contenedor">
     <div class="seccion__intro">
-      <span class="etiqueta">Congreso Nacional de Transporte Especial 2027</span>
-      <h2>Un espacio construido por y para el sector</h2>
+      <span class="etiqueta">Primer congreso · 25 y 26 de febrero</span>
+      <h2><span class="romano">I</span> Congreso Nacional de Transporte Especial 2027</h2>
+      <p class="lema">«Un sector, una visión, un mismo camino»</p>
       <p>GENTE y ASONALTET invitan a empresarios, gerentes y directivos del transporte
-         especial y de turismo al congreso del jueves 25 y viernes 26 de febrero de 2027,
+         especial y de turismo a este primer congreso, el jueves 25 y viernes 26 de febrero de 2027,
          en el Hotel Dorado La 70 de Medellín. Más que un evento, es una convocatoria a unir
          voces: discutir con rigor los temas del sector, construir posiciones comunes y
          llevarlas, de manera organizada, ante las autoridades que toman las decisiones.</p>
     </div>
 
     <!-- Componentes del congreso -->
-    <div class="rejilla rejilla--4">
+    <div class="rejilla">
       <article class="tarjeta">
         <span class="tarjeta__num">01</span>
         <h3>Foro académico</h3>
@@ -161,7 +169,35 @@
         <span class="tarjeta__num">04</span>
         <h3>Muestra comercial</h3>
         <p>Exhibición de productos, servicios y soluciones para el sector.</p>
+        <p><a href="expositores.html">Quiero ser expositor →</a></p>
       </article>
+      <article class="tarjeta">
+        <span class="tarjeta__num">05</span>
+        <h3>Mesas de diálogo regional</h3>
+        <p>Conformación y articulación de las mesas regionales del sector.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="tarjeta__num">06</span>
+        <h3>«Soy amigo del ciclista»</h3>
+        <p>Lanzamiento oficial de la campaña de seguridad vial.</p>
+      </article>
+    </div>
+
+    <!-- Ejes temáticos -->
+    <h3 class="subtitulo">Ejes temáticos de las conferencias académicas</h3>
+    <ol class="ejes">
+      <li>Liderazgo y visión estratégica</li>
+      <li>Obligaciones laborales en el sector transporte</li>
+      <li>Sistemas integrados de gestión y Plan Estratégico de Seguridad Vial (PESV)</li>
+      <li>Contratación estatal aplicada al transporte especial</li>
+      <li>Actualización en obligaciones contables y tributarias</li>
+    </ol>
+
+    <!-- Entregable central -->
+    <div class="entregable">
+      <span class="etiqueta">Entregable central</span>
+      <p>Documento oficial de conclusiones y propuestas técnicas, consolidado y aprobado en el cierre
+         del evento para entrega directa a las autoridades del sector transporte.</p>
     </div>
 
     <!-- Ruta del encuentro -->
@@ -169,8 +205,9 @@
     <ol class="ruta">
       <li class="ruta__paso">
         <span class="ruta__fecha">Jue 25 y vie 26 feb</span>
-        <h4>Congreso</h4>
-        <p>Foro académico, mesas sectoriales, rueda de negocios y muestra comercial en el Hotel Dorado La 70.</p>
+        <h4>I Congreso</h4>
+        <p class="ruta__hora">8:30 a. m. a 6:30 p. m.</p>
+        <p>Foro académico, mesas sectoriales y regionales, rueda de negocios y muestra comercial en el Hotel Dorado La 70.</p>
       </li>
       <li class="ruta__paso">
         <span class="ruta__fecha">Vie 26 feb · noche</span>
@@ -201,31 +238,28 @@
   </div>
 </section>
 
-<!-- ======================= INSCRIPCIÓN (NUEVO) ======================= -->
+<!-- ======================= INSCRIPCIÓN ======================= -->
 <section class="seccion seccion--alt" id="inscripcion">
   <div class="contenedor">
     <div class="seccion__intro">
       <span class="etiqueta">Inscripción</span>
-      <h2>Reserve su cupo y el de su equipo</h2>
-      <p>Valores por persona, en pesos colombianos. La inscripción anticipada tiene un
-         descuento de $50.000 por persona frente a la tarifa regular.</p>
+      <h2>Reserva tu cupo y el de tu equipo</h2>
+      <p>Valores por persona, en pesos colombianos (COP).</p>
     </div>
 
     <div class="tarifas">
-      <article class="tarifa" data-hasta="2026-12-10">
-        <span class="tarifa__estado" hidden>Tarifa vigente</span>
-        <h3>Inscripción anticipada</h3>
+      <article class="tarifa tarifa--vigente">
+        <h3>Afiliados GENTE y ASONALTET</h3>
         <div class="tarifa__valor">$470.000</div>
-        <div class="tarifa__nota">Hasta el 10 de diciembre de 2026</div>
+        <div class="tarifa__nota">COP por persona</div>
       </article>
-      <article class="tarifa" data-desde="2026-12-11">
-        <span class="tarifa__estado" hidden>Tarifa vigente</span>
-        <h3>Inscripción regular</h3>
+      <article class="tarifa">
+        <h3>Público general</h3>
         <div class="tarifa__valor">$520.000</div>
-        <div class="tarifa__nota">A partir del 11 de diciembre de 2026</div>
+        <div class="tarifa__nota">COP por persona</div>
       </article>
       <article class="tarifa tarifa--extra">
-        <h3>Tour opcional a Guatapé</h3>
+        <h3>Tour de integración a Guatapé (opcional)</h3>
         <div class="tarifa__valor">$140.000</div>
         <div class="tarifa__nota">Sábado 27 de febrero · valor adicional</div>
       </article>
@@ -239,10 +273,14 @@
         <li>Noche de integración en la Terraza 360 del hotel (viernes 26).</li>
       </ul>
       <div class="incluye__acciones">
-        <a class="boton boton--primario" href="https://wa.me/573103727710?text=Hola%2C%20quiero%20inscribirme%20al%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener">Inscribirme por WhatsApp</a>
-        <a class="boton boton--linea" href="mailto:gerencia@movilidadalderecho.com?subject=Inscripci%C3%B3n%20Congreso%20Nacional%20de%20Transporte%20Especial%202027">Escribir al correo</a>
+        <a class="boton boton--primario" href="https://forms.gle/Ah5NQULK3eYsbvFH7" target="_blank" rel="noopener">Diligenciar formulario de inscripción</a>
       </div>
-      <p class="incluye__contacto">WhatsApp: 310 372 7710 · Correo: gerencia@movilidadalderecho.com</p>
+      <h3 class="canales__titulo">Canales de atención</h3>
+      <div class="canales" aria-label="Canales de atención">
+        <a class="canal canal--wa" href="https://wa.me/573243591943?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20I%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener"><span class="canal__icono"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span><b>WhatsApp</b>324 359 19 43</span></a>
+        <a class="canal canal--gmail" href="mailto:gremiounidosasonaltetgente@gmail.com" data-correo data-abrir-correo><span class="canal__icono"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span><span><b>Correo</b><span data-correo-texto>gremiounidosasonaltetgente@gmail.com</span></span></a>
+        <a class="canal canal--tel" href="tel:+573043915220" data-copiar="3043915220"><span class="canal__icono"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg></span><span><b>Llamadas</b>304 391 5220</span></a>
+      </div>
     </div>
   </div>
 </section>
@@ -253,7 +291,9 @@
     <div class="seccion__intro">
       <span class="etiqueta">Sede y alojamiento</span>
       <h2>Hotel Dorado La 70, Medellín</h2>
-      <p>Carrera 70 No. 44B-66, sector Laureles – Estadio. Salones de eventos totalmente
+      <p class="direccion"><b>Carrera 70 No. 44B-66, Medellín</b><br>
+        <a class="boton boton--linea" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel%20Dorado%20La%2070%2C%20Carrera%2070%20%2344B-66%2C%20Medell%C3%ADn" target="_blank" rel="noopener">Ver ubicación en Google Maps</a></p>
+      <p>En el sector Laureles – Estadio: salones de eventos totalmente
          dotados, restaurante, casino y terraza panorámica, en una de las zonas más agradables
          y de mejor oferta gastronómica de la ciudad.</p>
     </div>
@@ -267,7 +307,9 @@
       <figure><img src="assets/img/congreso/restaurante.jpg" alt="Restaurante del hotel" loading="lazy"><figcaption>Restaurante</figcaption></figure>
     </div>
 
-    <h3 class="subtitulo">Tarifas especiales de alojamiento para el congreso</h3>
+    <h3 class="subtitulo">Tarifas especiales de alojamiento para el I Congreso</h3>
+    <p class="convenio"><b>Para acceder a la tarifa convenio:</b> indica el código <b>«Congreso Nacional de Transporte Especial»</b>
+       al momento de reservar, o coordina previamente por WhatsApp al <a href="https://wa.me/573243591943?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20I%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener">324 359 19 43</a>.</p>
     <div class="tarifas tarifas--hab">
       <article class="tarifa">
         <h3>Estándar individual</h3>
@@ -305,7 +347,7 @@
         </ul>
       </div>
     </div>
-    <p class="nota">Otras opciones de hospedaje: hay disponibilidad en hoteles cercanos de la zona
+    <p class="aclaracion">Otras opciones de hospedaje: hay disponibilidad en hoteles cercanos de la zona
        Estadio – Laureles, a pocos minutos a pie del hotel sede.</p>
   </div>
 </section>
@@ -315,14 +357,14 @@
   <div class="contenedor">
     <div class="cierre">
       <div>
-        <h2>Contamos con su presencia</h2>
-        <p>El futuro del transporte especial se construye entre todos. Lo invitamos a ser parte
-           de esta conversación, a traer las inquietudes de su empresa y a sumar su voz a las
+        <h2>Contamos con tu presencia</h2>
+        <p>El futuro del transporte especial se construye entre todos. Te invitamos a ser parte
+           de este primer congreso, a traer las inquietudes de tu empresa y a sumar tu voz a las
            propuestas del sector.</p>
         <p class="cierre__firma">Liliana Patricia Leal Lugo · Directora Ejecutiva<br>GENTE · ASONALTET</p>
       </div>
       <div class="cierre__acciones">
-        <a class="boton boton--primario" href="#inscripcion">Ver inscripción</a>
+        <a class="boton boton--primario" href="https://forms.gle/Ah5NQULK3eYsbvFH7" target="_blank" rel="noopener">Inscríbete aquí</a>
         <a class="boton boton--secundario" href="#contacto">Informes</a>
       </div>
     </div>
@@ -340,7 +382,14 @@
          documentados y presentados formalmente ante el Gobierno Nacional.</p>
     </div>
 
-    <div class="rejilla">
+    <div class="pestanas" data-pestanas>
+      <div class="pestanas__lista" role="tablist" aria-label="Ejes del diagnóstico">
+        <button type="button" role="tab" id="tab-financiero" aria-controls="eje-financiero" aria-selected="true">Eje Financiero y Operativo <span>4</span></button>
+        <button type="button" role="tab" id="tab-seguridad" aria-controls="eje-seguridad" aria-selected="false">Eje Seguridad e Infraestructura <span>2</span></button>
+        <button type="button" role="tab" id="tab-juridico" aria-controls="eje-juridico" aria-selected="false">Eje Jurídico y Regulatorio <span>5</span></button>
+      </div>
+      <div class="pestanas__panel" role="tabpanel" id="eje-financiero" aria-labelledby="tab-financiero">
+        <div class="rejilla rejilla--2">
       <article class="tarjeta">
         <span class="tarjeta__num">01</span>
         <h3>Inviabilidad financiera por alza de combustibles</h3>
@@ -365,6 +414,10 @@
         <p>Vehículos particulares y plataformas operan al margen de la ley en zonas turísticas,
            generando <b>competencia desleal</b> sin control de las autoridades locales.</p>
       </article>
+        </div>
+      </div>
+      <div class="pestanas__panel" role="tabpanel" id="eje-seguridad" aria-labelledby="tab-seguridad">
+        <div class="rejilla rejilla--2">
       <article class="tarjeta">
         <span class="tarjeta__num">05</span>
         <h3>Deterioro del orden público en las vías</h3>
@@ -377,6 +430,10 @@
         <p>Sin correlación entre el costo del peaje y el estado real de las carreteras:
            tiempos de viaje duplicados y desgaste acelerado del vehículo.</p>
       </article>
+        </div>
+      </div>
+      <div class="pestanas__panel" role="tabpanel" id="eje-juridico" aria-labelledby="tab-juridico">
+        <div class="rejilla">
       <article class="tarjeta">
         <span class="tarjeta__num">07</span>
         <h3>Persecución operativa injustificada</h3>
@@ -407,13 +464,17 @@
         <p>Tratar el servicio como un bien de características uniformes fomenta una
            <b>guerra de precios</b> que compromete la seguridad vial y desincentiva la formalización.</p>
       </article>
+        </div>
+      </div>
+    </div>
+    <div class="pestanas__doc">
       <article class="tarjeta" style="border-left-color:var(--ambar);background:var(--gris-050)">
         <span class="tarjeta__num" style="background:#fff">→</span>
         <h3>Documento completo</h3>
         <p>La exposición formal de los once puntos fue radicada ante la Comisión de Empalme del
            Ministerio de Transporte.</p>
         <p><a href="#contacto">Solicitar el documento</a></p>
-        <p><a href="#congreso">Llevarlos a las mesas del Congreso 2027 →</a></p>
+        <p><a href="#congreso">Llevarlos a las mesas del I Congreso 2027 →</a></p>
       </article>
     </div>
   </div>
@@ -431,9 +492,9 @@
            Superintendencia de Transporte y los representantes legales de los gremios suscritos.</p>
         <p>El propósito: construir soluciones conjuntas que salvaguarden la legalidad, la
            seguridad vial y la estabilidad socioeconómica de miles de familias.</p>
-        <p class="peticion__congreso">El Congreso Nacional de Transporte Especial 2027 es el espacio
+        <p class="peticion__congreso">El I Congreso Nacional de Transporte Especial 2027 es el espacio
            para construir posiciones comunes y llevarlas, de manera organizada, ante las
-           autoridades. <a href="#congreso">Conozca el congreso →</a></p>
+           autoridades. <a href="#congreso">Conoce el congreso →</a></p>
       </div>
       <div>
         <ul class="lista-check">
@@ -470,40 +531,34 @@
   <div class="contenedor">
     <div class="seccion__intro">
       <span class="etiqueta">Contacto</span>
-      <h2>Escríbanos</h2>
+      <h2>Escríbenos</h2>
       <p>Atención a empresas agremiadas, entidades públicas y medios de comunicación.</p>
     </div>
 
+    <h3>Canales de atención · I Congreso 2027</h3>
+    <div class="canales" aria-label="Canales de atención">
+        <a class="canal canal--wa" href="https://wa.me/573243591943?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20I%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener"><span class="canal__icono"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span><b>WhatsApp</b>324 359 19 43</span></a>
+        <a class="canal canal--gmail" href="mailto:gremiounidosasonaltetgente@gmail.com" data-correo data-abrir-correo><span class="canal__icono"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></span><span><b>Correo</b><span data-correo-texto>gremiounidosasonaltetgente@gmail.com</span></span></a>
+        <a class="canal canal--tel" href="tel:+573043915220" data-copiar="3043915220"><span class="canal__icono"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02z"/></svg></span><span><b>Llamadas</b>304 391 5220</span></a>
+      </div>
+
     <div class="contacto">
       <div>
+        <h3>Canal institucional y asuntos jurídicos (GENTE)</h3>
         <div class="dato">
           <div class="dato__icono">@</div>
-          <div>
-            <div class="dato__clave">Correo electrónico</div>
-            <div class="dato__valor"><a href="mailto:lilianalealabogados@gmail.com">lilianalealabogados@gmail.com</a></div>
-          </div>
+          <div><div class="dato__clave">Correo electrónico</div>
+            <div class="dato__valor"><a href="mailto:lilianalealabogados@gmail.com">lilianalealabogados@gmail.com</a></div></div>
         </div>
         <div class="dato">
           <div class="dato__icono">☎</div>
-          <div>
-            <div class="dato__clave">Teléfono</div>
-            <div class="dato__valor"><a href="tel:+573103727710">+57 310 372 7710</a></div>
-          </div>
+          <div><div class="dato__clave">Teléfono</div>
+            <div class="dato__valor"><a href="tel:+573103727710">310 372 7710</a></div></div>
         </div>
         <div class="dato">
           <div class="dato__icono">◎</div>
-          <div>
-            <div class="dato__clave">Dirección</div>
-            <div class="dato__valor">Cra 51D #67-44, piso 3 — Medellín, Antioquia</div>
-          </div>
-        </div>
-        <div class="dato dato--congreso">
-          <div class="dato__icono">★</div>
-          <div>
-            <div class="dato__clave">Informes e inscripciones · Congreso 2027</div>
-            <div class="dato__valor">WhatsApp <a href="https://wa.me/573103727710" target="_blank" rel="noopener">310 372 7710</a><br>
-              <a href="mailto:gerencia@movilidadalderecho.com">gerencia@movilidadalderecho.com</a></div>
-          </div>
+          <div><div class="dato__clave">Dirección</div>
+            <div class="dato__valor">Cra 51D #67-44, piso 3, Medellín</div></div>
         </div>
       </div>
 
@@ -524,13 +579,27 @@
 <!-- ======================= PIE ======================= -->
 <footer class="pie">
   <div class="contenedor">
-    <div class="pie__fila">
-      <img src="assets/img/logo-gente.png" alt="GENTE">
+    <div class="pie__cols">
       <div>
-        Cra 51D #67-44, piso 3 · Medellín, Colombia<br>
-        <a href="mailto:lilianalealabogados@gmail.com">lilianalealabogados@gmail.com</a> ·
-        <a href="tel:+573103727710">+57 310 372 7710</a><br>
-        <a href="#congreso">Congreso Nacional de Transporte Especial 2027 · 25 y 26 de febrero · Medellín</a> ·
+        <img src="assets/img/logo-gente.png" alt="GENTE">
+        <div class="redes" aria-label="Redes sociales"><a href="https://www.instagram.com/movalderecho" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.facebook.com/movilidadalderecho" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a><a href="https://www.tiktok.com/@movilidadalderecho" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://wa.me/573243591943?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20I%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
+      </div>
+      <div>
+        <h3>Canal institucional y asuntos jurídicos</h3>
+        <a href="mailto:lilianalealabogados@gmail.com">lilianalealabogados@gmail.com</a><br>
+        <a href="tel:+573103727710">310 372 7710</a><br>
+        Cra 51D #67-44, piso 3, Medellín
+      </div>
+      <div>
+        <h3>Inscripciones y muestra comercial</h3>
+        <a href="mailto:gremiounidosasonaltetgente@gmail.com" data-correo data-abrir-correo>gremiounidosasonaltetgente@gmail.com</a><br>
+        WhatsApp <a href="https://wa.me/573243591943?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20I%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener">324 359 19 43</a><br>
+        Llamadas <a href="tel:+573043915220" data-copiar="3043915220">304 391 5220</a>
+      </div>
+      <div>
+        <h3>Enlaces</h3>
+        <a href="#congreso">I Congreso 2027</a><br>
+        <a href="#peticion">Nuestra petición</a><br>
         <a href="blog.html">Blog</a>
       </div>
     </div>
@@ -540,24 +609,32 @@
   </div>
 </footer>
 
-<script>
-/* Marca la tarifa de inscripción vigente según la fecha de hoy (sin cuenta regresiva). */
-(function () {
-  try {
-    var hoy = new Date(); hoy.setHours(0,0,0,0);
-    document.querySelectorAll('.tarifa[data-hasta], .tarifa[data-desde]').forEach(function (t) {
-      var hasta = t.getAttribute('data-hasta'), desde = t.getAttribute('data-desde');
-      var vigente = false;
-      if (hasta) vigente = hoy <= new Date(hasta + 'T23:59:59');
-      if (desde) vigente = hoy >= new Date(desde + 'T00:00:00');
-      if (vigente) {
-        t.classList.add('tarifa--vigente');
-        var e = t.querySelector('.tarifa__estado'); if (e) e.hidden = false;
-      }
-    });
-  } catch (e) {}
-})();
-</script>
+<!-- ======================= WHATSAPP FLOTANTE ======================= -->
+<a class="wa-flotante" href="https://wa.me/573243591943?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20I%20Congreso%20Nacional%20de%20Transporte%20Especial%202027" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al 324 359 19 43"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<!-- ======================= PANEL DE CORREO ======================= -->
+<dialog class="correo" id="panel-correo" aria-labelledby="correo-titulo">
+  <form id="form-correo" novalidate>
+    <button class="correo__cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+    <h2 id="correo-titulo">Escríbenos un correo</h2>
+    <p class="correo__para">Para: <b data-correo-texto>gremiounidosasonaltetgente@gmail.com</b></p>
+    <label for="c-nombre">Nombre</label>
+    <input id="c-nombre" name="nombre" autocomplete="name" required maxlength="100">
+    <div class="correo__fila">
+      <div><label for="c-correo">Tu correo</label><input id="c-correo" name="email" type="email" autocomplete="email" required maxlength="150"></div>
+      <div><label for="c-tel">Teléfono (opcional)</label><input id="c-tel" name="telefono" type="tel" autocomplete="tel" maxlength="30"></div>
+    </div>
+    <label for="c-mensaje">Mensaje</label>
+    <textarea id="c-mensaje" name="mensaje" rows="5" required maxlength="3000"></textarea>
+    <input class="correo__trampa" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="correo__estado" id="correo-estado" role="status" aria-live="polite"></p>
+    <button class="boton boton--primario" type="submit">Enviar mensaje</button>
+    <p class="correo__otros">O envíalo desde tu cuenta: <button type="button" data-via="gmail">Gmail</button> · <button type="button" data-via="mail">Mi aplicación de correo</button></p>
+    <p class="correo__aviso">Usaremos tus datos solo para responderte. El envío se hace a través del servicio externo FormSubmit.</p>
+  </form>
+</dialog>
+<div class="aviso-copia" id="aviso-copia" role="status" aria-live="polite"></div>
+<script src="assets/js/sitio.js"></script>
 
 </body>
 </html>
