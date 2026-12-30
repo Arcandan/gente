@@ -5,7 +5,7 @@
   "use strict";
 
   /* ---------- CONFIGURACIÓN: cambiar aquí el correo lo cambia en todo el sitio ---------- */
-  var CORREO = "gremiounidosasonaltetgente@gmail.com";
+  var CORREO = "gremiosunidosasonaltetgente@gmail.com";
   /* Después de activar FormSubmit se puede poner aquí el código que envía, en lugar del correo */
   var DESTINO_ENVIO = CORREO;
   var ASUNTO = "Mensaje desde gremiogente.com — I Congreso 2027";

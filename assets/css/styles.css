@@ -442,7 +442,6 @@ html{scroll-padding-top:140px}
   display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;
   padding:6px 16px;margin-bottom:18px;font-size:.86rem;font-weight:700
 }
-.slide .slide__primero{color:var(--ambar);font-weight:700;font-size:1.2rem;margin-bottom:10px}
 .slide__acciones{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
 .carrusel__flecha{
   position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;cursor:pointer;
@@ -605,4 +604,54 @@ html{scroll-padding-top:140px}
   .slide__costos li{flex-direction:row;align-items:center;padding:7px 12px;border-top-width:1px;border-top-color:rgba(255,255,255,.28);border-left:3px solid var(--ambar)}
   .slide__costos .es-opcional{border-top-color:rgba(255,255,255,.28);border-left-color:var(--cian)}
   .slide__costos b{font-size:1.15rem}
+}
+
+/* ---------- Códigos QR en los banners ---------- */
+.slide__texto--qr{display:grid;grid-template-columns:minmax(0,720px) 200px;justify-content:space-between;gap:32px;align-items:center}
+.qr{display:block;background:#fff;border-radius:var(--radio);padding:10px 10px 12px;text-align:center;box-shadow:0 14px 36px rgba(0,0,0,.32)}
+.qr img{width:100%;height:auto;image-rendering:pixelated}
+.qr span{display:block;margin-top:4px;font-size:.9rem;line-height:1.3;font-weight:700;color:var(--azul-tinta)}
+.qr:hover{text-decoration:none}
+.qr:focus-visible{outline:3px solid var(--cian);outline-offset:3px}
+.hero{position:relative}
+.qr--hero{position:absolute;top:50%;left:calc(50% + min(50vw,800px)*.56);width:min(15vw,230px);transform:translateY(-38%)}
+@media (max-width:960px){
+  .slide__texto--qr{grid-template-columns:minmax(0,1fr) 150px;gap:22px}
+  .qr--hero{display:none}
+}
+@media (max-width:760px){.slide__texto--qr{display:block}.slide .qr{display:none}}
+
+/* ---------- Página de expositores ---------- */
+.compradores{background:var(--gris-050);border-left:4px solid var(--cian);border-radius:var(--radio);padding:24px 28px}
+.compradores p{margin:0 0 14px}
+.compradores ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.compradores li{background:#fff;border:1px solid var(--gris-100);border-radius:999px;padding:6px 15px;font-size:.9rem;font-weight:600;color:var(--azul-marino)}
+.opciones{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra)}
+.opciones thead th{background:var(--azul-tinta);color:#fff;font-size:.86rem;text-align:left;padding:14px 20px}
+.opciones tbody th,.opciones td{padding:20px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--gris-100)}
+.opciones tbody tr:last-child>*{border-bottom:0}
+.opciones tbody th{width:22%;color:var(--azul-marino);font-size:1.08rem;line-height:1.3}
+.opciones ul{margin:0;padding-left:18px}
+.opciones li+li{margin-top:5px}
+.opciones td{font-size:.96rem}
+.opciones td[data-t]{font-weight:700;color:var(--azul-inst);font-size:1.1rem;white-space:nowrap}
+.opciones td[data-t="Inversión"],.opciones thead th:last-child{text-align:right}
+.opciones td[data-t="Inversión"]{font-size:1.35rem;font-weight:800;color:var(--azul-marino)}
+.plano{display:grid;grid-template-columns:400px 1fr;gap:52px;align-items:center}
+.plano__img{display:block;background:#fff;border:1px solid var(--gris-100);border-radius:var(--radio);padding:12px;box-shadow:var(--sombra);text-align:center;font-weight:700;font-size:.92rem}
+.plano__img img{width:100%;height:auto;margin-bottom:8px}
+.plano__datos{margin:24px 0 0}
+.plano__datos dt{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--azul-marino)}
+.plano__datos dt i{width:26px;height:16px;border-radius:5px;border:1px solid rgba(27,46,82,.35)}
+.plano__datos dd{margin:2px 0 16px 36px;color:var(--gris-600);font-size:.97rem}
+@media (max-width:960px){.plano{grid-template-columns:1fr;gap:30px}.plano__img{max-width:440px;width:100%;margin:0 auto}}
+@media (max-width:760px){
+  .opciones thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .opciones,.opciones tbody,.opciones tr,.opciones tbody th,.opciones td{display:block;width:100%}
+  .opciones tbody tr{padding:18px 20px;border-bottom:1px solid var(--gris-300)}
+  .opciones tbody tr:last-child{border-bottom:0}
+  .opciones tbody th,.opciones td{padding:0;border:0}
+  .opciones tbody th{margin-bottom:8px}
+  .opciones td[data-t],.opciones td[data-t="Inversión"]{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px}
+  .opciones td[data-t]::before{content:attr(data-t);font-size:.9rem;font-weight:600;color:var(--gris-600)}
 }
